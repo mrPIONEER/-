@@ -1,0 +1,6 @@
+{
+  "name": "Мой Хаб",
+  "description": "Модульное личное приложение для жизни с модулем быстрого учёта ежемесячного кешбэка по банкам и категориям.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

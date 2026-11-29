@@ -1,0 +1,114 @@
+<resources>
+    <string name="app_name">Мой Хаб</string>
+
+    <!-- Navigation -->
+    <string name="nav_cashback">Кешбэк</string>
+    <string name="nav_hub">Модули</string>
+
+    <!-- Hub Screen -->
+    <string name="hub_title">Мой Хаб</string>
+    <string name="hub_subtitle">Личная система модулей для жизни</string>
+    <string name="hub_active_modules">Активные модули</string>
+    <string name="hub_module_cashback_title">Кешбэк</string>
+    <string name="hub_module_cashback_desc">Ежемесячные категории и проценты по всем вашим банкам в быстром доступе</string>
+    <string name="hub_open_module">Открыть</string>
+    <string name="hub_settings_title">Быстрый доступ</string>
+    <string name="hub_start_on_cashback_title">Открывать «Кешбэк» сразу</string>
+    <string name="hub_start_on_cashback_desc">При запуске сразу открывать категории текущего месяца — удобно на кассе</string>
+    <string name="hub_manage_banks">Мои банки</string>
+    <string name="hub_manage_banks_desc">Добавить, переименовать или изменить цвета карт</string>
+    <string name="hub_share_summary">Поделиться сводкой</string>
+    <string name="hub_share_summary_desc">Отправить список кешбэка за текущий месяц текстом</string>
+    <string name="hub_architecture_title">Модульная архитектура</string>
+    <string name="hub_architecture_desc">Приложение построено на реестре независимых модулей — сюда легко добавлять новые разделы для жизни по мере необходимости.</string>
+    <string name="hub_local_storage_note">Все данные хранятся локально на этом устройстве.</string>
+
+    <!-- Cashback Screen -->
+    <string name="cashback_title">Кешбэк</string>
+    <string name="cashback_prev_month">Предыдущий месяц</string>
+    <string name="cashback_next_month">Следующий месяц</string>
+    <string name="cashback_today_month">Текущий месяц</string>
+    <string name="cashback_search_placeholder">Поиск: такси, аптеки, банк…</string>
+    <string name="cashback_clear_search">Очистить поиск</string>
+    <string name="cashback_view_by_category">По категориям</string>
+    <string name="cashback_view_by_bank">По банкам</string>
+    <string name="cashback_stat_banks">Банков</string>
+    <string name="cashback_stat_categories">Категорий</string>
+    <string name="cashback_stat_max">Макс. %</string>
+    <string name="cashback_add_fab">Кешбэк</string>
+    <string name="cashback_add_entry_title">Новый кешбэк</string>
+    <string name="cashback_edit_entry_title">Изменить кешбэк</string>
+    <string name="cashback_empty_title">Пока пусто за этот месяц</string>
+    <string name="cashback_empty_subtitle">Добавьте выбранные категории кешбэка по вашим банкам, чтобы быстро проверять выгодную карту перед оплатой.</string>
+    <string name="cashback_empty_action">Добавить кешбэк</string>
+    <string name="cashback_search_empty_title">Ничего не найдено</string>
+    <string name="cashback_search_empty_subtitle">Попробуйте изменить запрос или переключить месяц.</string>
+    <string name="cashback_copy_prev_title">Перенести из прошлого месяца?</string>
+    <string name="cashback_copy_prev_action">Перенести</string>
+    <string name="cashback_best_badge">Лучший</string>
+    <string name="cashback_add_for_bank">Добавить категорию</string>
+    <string name="cashback_share_chooser">Поделиться кешбэком</string>
+    <string name="cashback_copied_feedback">Скопировано из прошлого месяца</string>
+
+    <!-- Entry Sheet -->
+    <string name="field_bank">Банк</string>
+    <string name="field_new_bank_short">+ Банк</string>
+    <string name="field_category">Категория</string>
+    <string name="field_category_hint">Например, Супермаркеты или АЗС</string>
+    <string name="field_percentage">Процент кешбэка (%)</string>
+    <string name="field_note">Заметка или лимит (необязательно)</string>
+    <string name="field_note_hint">Например, до 3 000 ₽ или оплата QR</string>
+    <string name="action_save">Сохранить</string>
+    <string name="action_save_and_more">Ещё один</string>
+    <string name="action_delete">Удалить</string>
+    <string name="action_cancel">Отмена</string>
+    <string name="action_add">Добавить</string>
+    <string name="action_close">Закрыть</string>
+    <string name="error_select_bank">Выберите или добавьте банк</string>
+    <string name="error_enter_category">Укажите категорию</string>
+    <string name="error_enter_percent">Укажите корректный процент</string>
+
+    <!-- Banks Sheet -->
+    <string name="banks_sheet_title">Мои банки</string>
+    <string name="banks_add_title">Новый банк</string>
+    <string name="banks_edit_title">Редактировать банк</string>
+    <string name="banks_name_hint">Название банка</string>
+    <string name="banks_quick_presets">Быстрый выбор</string>
+    <string name="banks_color_label">Цвет карты</string>
+    <string name="banks_empty_hint">Добавьте банки, картами которых пользуетесь — они появятся в быстром выборе при записи кешбэка.</string>
+    <string name="banks_delete_confirm_title">Удалить банк?</string>
+    <string name="banks_delete_confirm_body">Все записи кешбэка для этого банка за все месяцы тоже будут удалены.</string>
+    <string name="cd_edit_bank">Редактировать банк</string>
+    <string name="cd_delete_bank">Удалить банк</string>
+    <string name="cd_manage_banks">Управление банками</string>
+    <string name="cd_share_cashback">Поделиться списком кешбэка</string>
+    <string name="cd_hero_illustration">Иллюстрация банковских карт</string>
+
+    <!-- Tasks Module -->
+    <string name="nav_tasks">Дела</string>
+    <string name="hub_module_tasks_title">Дела</string>
+    <string name="hub_module_tasks_desc">Простые списки дел, покупок и задач на каждый день</string>
+    <string name="tasks_title">Дела</string>
+    <string name="tasks_add_list_chip">Список</string>
+    <string name="tasks_input_placeholder">Новое дело…</string>
+    <string name="tasks_add_task_cd">Добавить дело</string>
+    <string name="tasks_completed_section">Выполнено</string>
+    <string name="tasks_clear_completed">Очистить выполненные</string>
+    <string name="tasks_empty_no_lists_title">Создайте первый список</string>
+    <string name="tasks_empty_no_lists_subtitle">Разделяйте задачи по темам — например, «Покупки», «Дом» или «Работа».</string>
+    <string name="tasks_empty_no_lists_action">Создать список</string>
+    <string name="tasks_empty_list_title">В этом списке пока пусто</string>
+    <string name="tasks_empty_list_subtitle">Введите дело в поле выше, чтобы быстро добавить его.</string>
+    <string name="tasks_edit_dialog_title">Изменить дело</string>
+    <string name="tasks_lists_sheet_title">Мои списки</string>
+    <string name="tasks_list_add_title">Новый список</string>
+    <string name="tasks_list_edit_title">Редактировать список</string>
+    <string name="tasks_list_name_hint">Название списка</string>
+    <string name="tasks_list_color_label">Цвет списка</string>
+    <string name="tasks_list_delete_title">Удалить список?</string>
+    <string name="tasks_list_delete_body">Все дела внутри этого списка тоже будут удалены.</string>
+    <string name="cd_manage_lists">Управление списками</string>
+    <string name="cd_delete_task">Удалить дело</string>
+    <string name="cd_edit_list">Редактировать список</string>
+    <string name="cd_delete_list">Удалить список</string>
+</resources>
